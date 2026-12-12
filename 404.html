@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Página não encontrada | Águia Imports</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        margin: 0;
+        background: #050507;
+        color: #f4f1ea;
+        line-height: 1.6;
+      }
+      main {
+        width: min(100% - 2rem, 800px);
+        margin: 4rem auto;
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: clamp(2.2rem, 6vw, 4rem);
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        background: #ff9b07;
+        color: #08090c;
+        font-weight: 700;
+      }
+      a:focus-visible {
+        outline: 3px solid #fff;
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>Erro 404</p>
+      <h1>Página não encontrada</h1>
+      <p>O endereço acessado não corresponde a uma página deste site.</p>
+      <a id="home" href="/">Voltar ao início</a>
+      <script>
+        if (location.hostname.endsWith("github.io"))
+          document.getElementById("home").href =
+            "/aguia-imports-institutional/";
+      </script>
+    </main>
+  </body>
+</html>
