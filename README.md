@@ -18,8 +18,8 @@ O logotipo foi reutilizado de `apps/web/app/aguia-logo.webp` do projeto Águia I
 
 ## Publicação e domínio
 
-GitHub Pages deve publicar a raiz da branch `main`. Enquanto o DNS e o conteúdo jurídico não forem concluídos, a URL de visualização é `https://edualexandre.github.io/aguia-imports-institutional/`. Os links são relativos para que a navegação também funcione na prévia em subcaminho. Ainda é necessário validar todas as páginas no domínio personalizado antes de uso no OAuth.
+GitHub Pages publica a raiz da branch `main`. O domínio personalizado `fabricadesoftware-lab.bid` já está vinculado ao repositório, e o GitHub criou `CNAME` automaticamente. A URL pública só ficará acessível depois que o proprietário configurar o DNS. Os links internos são relativos e devem ser testados novamente no domínio personalizado antes de uso no OAuth.
 
-**Não criar `CNAME` nem configurar o custom domain em Pages antes de confirmar a intenção de apontar DNS**, pois isso pode fazer a prévia redirecionar para um domínio ainda sem resolução. Depois que o proprietário configurar os registros e os conteúdos forem aprovados, configurar o domínio personalizado `fabricadesoftware-lab.bid` em Settings → Pages, criar `CNAME` com esse único host, aguardar o certificado e ativar **Enforce HTTPS**. O GitHub recomenda vincular o domínio em Pages antes de apontar o DNS; nessa etapa, a ordem segura é vincular o domínio, conferir `CNAME`, aplicar DNS e validar HTTPS.
+O domínio Pages da conta (`bonecasdelaco.me`) foi herdado inicialmente por este projeto e não resolve. O vínculo explícito a `fabricadesoftware-lab.bid` evita associar o site àquele domínio e não altera o projeto que o utiliza. Próximas etapas: aplicar o DNS, confirmar resolução, aguardar o certificado e ativar **Enforce HTTPS** em Settings → Pages.
 
 O diagnóstico e a tabela de DNS estão em [docs/OPERACAO_GOOGLE_OAUTH.md](docs/OPERACAO_GOOGLE_OAUTH.md).

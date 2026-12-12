@@ -16,7 +16,7 @@ Atualizado em 12/12/2026. Evidências do repositório privado Águia Imports for
 
 Consultas públicas em 12/12/2026: o domínio `fabricadesoftware-lab.bid` usa `lars.ns.cloudflare.com` e `suzanne.ns.cloudflare.com`; o apex não publica A, AAAA, CNAME, MX ou CAA. Não resolveu por HTTP. Isso não comprova que não exista dependência de Cloudflare Tunnel não exposta no DNS. Conferir a zona e as rotas do Tunnel no painel antes de alterar.
 
-Quando o apex for confirmado livre, configurar no GitHub Pages o domínio personalizado `fabricadesoftware-lab.bid`, depois criar os registros abaixo na Cloudflare **sem sobrescrever outros nomes**:
+O domínio `fabricadesoftware-lab.bid` já está vinculado ao GitHub Pages deste repositório e o arquivo `CNAME` foi criado pelo GitHub. Quando o apex for confirmado livre no painel Cloudflare, criar os registros abaixo **sem sobrescrever outros nomes**:
 
 | TIPO | NOME | VALOR                 | PROXY    | FINALIDADE        |
 | ---- | ---- | --------------------- | -------- | ----------------- |
