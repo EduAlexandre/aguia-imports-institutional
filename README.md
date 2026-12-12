@@ -20,6 +20,6 @@ O logotipo foi reutilizado de `apps/web/app/aguia-logo.webp` do projeto Águia I
 
 GitHub Pages publica a raiz da branch `main`. O domínio personalizado `fabricadesoftware-lab.bid` já está vinculado ao repositório, e o GitHub criou `CNAME` automaticamente. A URL pública só ficará acessível depois que o proprietário configurar o DNS. Os links internos são relativos e devem ser testados novamente no domínio personalizado antes de uso no OAuth.
 
-O domínio Pages da conta (`bonecasdelaco.me`) foi herdado inicialmente por este projeto e não resolve. O vínculo explícito a `fabricadesoftware-lab.bid` evita associar o site àquele domínio e não altera o projeto que o utiliza. Próximas etapas: aplicar o DNS, confirmar resolução, aguardar o certificado e ativar **Enforce HTTPS** em Settings → Pages.
+Próximas etapas: aplicar o DNS, confirmar resolução, aguardar o certificado e ativar **Enforce HTTPS** em Settings → Pages.
 
-O diagnóstico e a tabela de DNS estão em [docs/OPERACAO_GOOGLE_OAUTH.md](docs/OPERACAO_GOOGLE_OAUTH.md).
+O handoff de DNS, Search Console e OAuth é entregue separadamente ao responsável; ele não faz parte deste repositório público.
