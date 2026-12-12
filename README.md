@@ -18,8 +18,8 @@ O logotipo foi reutilizado de `apps/web/app/aguia-logo.webp` do projeto Águia I
 
 ## Publicação e domínio
 
-GitHub Pages publica a raiz da branch `main`. O domínio personalizado `fabricadesoftware-lab.bid` já está vinculado ao repositório, e o GitHub criou `CNAME` automaticamente. A URL pública só ficará acessível depois que o proprietário configurar o DNS. Os links internos são relativos e devem ser testados novamente no domínio personalizado antes de uso no OAuth.
+GitHub Pages publica a raiz da branch `main` em `https://fabricadesoftware-lab.bid/`. O domínio está vinculado pelo arquivo `CNAME`. Em 12/12/2026, os quatro registros A e quatro AAAA resolveram nos nameservers autoritativos, o certificado do GitHub foi aprovado e **Enforce HTTPS** foi ativado. As quatro páginas responderam HTTP 200 por HTTPS com TLS válido; a página inexistente respondeu HTTP 404. Os links internos são relativos.
 
-Próximas etapas: aplicar o DNS, confirmar resolução, aguardar o certificado e ativar **Enforce HTTPS** em Settings → Pages.
+O redirecionamento de HTTP para HTTPS ainda não foi observado logo após a ativação e deve ser revalidado após a propagação da configuração do Pages. As minutas jurídicas permanecem em revisão, com `noindex`, e ainda não devem ser cadastradas no Google Auth Platform.
 
 O handoff de DNS, Search Console e OAuth é entregue separadamente ao responsável; ele não faz parte deste repositório público.
